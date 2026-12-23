@@ -1,0 +1,45 @@
+{
+  "passages": 25,
+  "reglage": {
+    "questions": 36,
+    "questions_hors_sujet": 12,
+    "refus_justifies": 11,
+    "refus_a_tort": 0,
+    "mots": {
+      "bon_passage_en_1er": 0.917,
+      "bon_passage_dans_les_3": 1.0,
+      "rang_reciproque_moyen": 0.958
+    },
+    "forme": {
+      "bon_passage_en_1er": 0.889,
+      "bon_passage_dans_les_3": 0.972,
+      "rang_reciproque_moyen": 0.932
+    },
+    "hybride": {
+      "bon_passage_en_1er": 0.944,
+      "bon_passage_dans_les_3": 0.972,
+      "rang_reciproque_moyen": 0.958
+    }
+  },
+  "controle": {
+    "questions": 18,
+    "questions_hors_sujet": 8,
+    "refus_justifies": 5,
+    "refus_a_tort": 0,
+    "mots": {
+      "bon_passage_en_1er": 0.778,
+      "bon_passage_dans_les_3": 0.889,
+      "rang_reciproque_moyen": 0.852
+    },
+    "forme": {
+      "bon_passage_en_1er": 0.833,
+      "bon_passage_dans_les_3": 0.944,
+      "rang_reciproque_moyen": 0.897
+    },
+    "hybride": {
+      "bon_passage_en_1er": 0.778,
+      "bon_passage_dans_les_3": 0.944,
+      "rang_reciproque_moyen": 0.872
+    }
+  }
+}

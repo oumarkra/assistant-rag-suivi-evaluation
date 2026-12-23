@@ -1,0 +1,300 @@
+{
+ "dans_le_corpus": [
+  {
+   "question": "Quelle est la différence entre le suivi et l'évaluation ?",
+   "document": "guide_suivi_evaluation",
+   "section": "Différence entre suivi et évaluation"
+  },
+  {
+   "question": "Quels sont les niveaux de la chaîne des résultats ?",
+   "document": "guide_suivi_evaluation",
+   "section": "Chaîne des résultats"
+  },
+  {
+   "question": "Qu'est-ce qu'un produit par rapport à un effet ?",
+   "document": "guide_suivi_evaluation",
+   "section": "Chaîne des résultats"
+  },
+  {
+   "question": "Que veut dire SMART ?",
+   "document": "guide_suivi_evaluation",
+   "section": "Indicateur SMART"
+  },
+  {
+   "question": "Quelles informations faut-il associer à chaque indicateur ?",
+   "document": "guide_suivi_evaluation",
+   "section": "Indicateur SMART"
+  },
+  {
+   "question": "À quoi sert une baseline ?",
+   "document": "guide_suivi_evaluation",
+   "section": "Situation de référence"
+  },
+  {
+   "question": "Pourquoi garder la même méthode au début et à la fin ?",
+   "document": "guide_suivi_evaluation",
+   "section": "Situation de référence"
+  },
+  {
+   "question": "Quels sont les six critères de l'OCDE ?",
+   "document": "guide_suivi_evaluation",
+   "section": "Critères d'évaluation"
+  },
+  {
+   "question": "Comment juger si les bénéfices vont durer ?",
+   "document": "guide_suivi_evaluation",
+   "section": "Critères d'évaluation"
+  },
+  {
+   "question": "Quelle est la différence entre théorie du changement et cadre logique ?",
+   "document": "guide_suivi_evaluation",
+   "section": "Théorie du changement"
+  },
+  {
+   "question": "Combien de personnes faut-il interroger pour une marge d'erreur de 5 points ?",
+   "document": "guide_collecte_donnees",
+   "section": "Taille de l'échantillon"
+  },
+  {
+   "question": "Qu'est-ce que l'effet de plan ?",
+   "document": "guide_collecte_donnees",
+   "section": "Taille de l'échantillon"
+  },
+  {
+   "question": "Combien de participants dans un focus group ?",
+   "document": "guide_collecte_donnees",
+   "section": "Méthodes qualitatives"
+  },
+  {
+   "question": "Peut-on collecter les données sans internet ?",
+   "document": "guide_collecte_donnees",
+   "section": "Collecte mobile"
+  },
+  {
+   "question": "Quel est l'avantage de Kobo ?",
+   "document": "guide_collecte_donnees",
+   "section": "Collecte mobile"
+  },
+  {
+   "question": "Quelle part des ménages faut-il revisiter ?",
+   "document": "guide_collecte_donnees",
+   "section": "Contrôle de la qualité"
+  },
+  {
+   "question": "Comment repérer un enquêteur qui triche ?",
+   "document": "guide_collecte_donnees",
+   "section": "Contrôle de la qualité"
+  },
+  {
+   "question": "Que faut-il pour interroger un enfant ?",
+   "document": "guide_collecte_donnees",
+   "section": "Consentement et protection des données"
+  },
+  {
+   "question": "Comment anonymiser les répondants ?",
+   "document": "guide_collecte_donnees",
+   "section": "Consentement et protection des données"
+  },
+  {
+   "question": "Pourquoi croiser plusieurs sources ?",
+   "document": "guide_collecte_donnees",
+   "section": "Triangulation"
+  },
+  {
+   "question": "Quel est le budget du projet EAU-ÉCOLE ?",
+   "document": "tdr_projet_fictif",
+   "section": "Contexte du projet"
+  },
+  {
+   "question": "Dans quelles régions intervient le projet ?",
+   "document": "tdr_projet_fictif",
+   "section": "Contexte du projet"
+  },
+  {
+   "question": "Combien de ménages le consultant doit-il enquêter ?",
+   "document": "tdr_projet_fictif",
+   "section": "Méthodologie attendue"
+  },
+  {
+   "question": "Combien de jours dure la mission ?",
+   "document": "tdr_projet_fictif",
+   "section": "Livrables et calendrier"
+  },
+  {
+   "question": "Quelle est la longueur maximale du rapport final ?",
+   "document": "tdr_projet_fictif",
+   "section": "Livrables et calendrier"
+  },
+  {
+   "question": "Combien d'années d'expérience sont demandées ?",
+   "document": "tdr_projet_fictif",
+   "section": "Profil du consultant"
+  },
+  {
+   "question": "Quelle note technique minimale faut-il pour ne pas être éliminé ?",
+   "document": "tdr_projet_fictif",
+   "section": "Critères de sélection"
+  },
+  {
+   "question": "Quand le consultant est-il payé ?",
+   "document": "tdr_projet_fictif",
+   "section": "Modalités de paiement"
+  },
+  {
+   "question": "Combien de points d'eau ont été construits ?",
+   "document": "rapport_projet_fictif",
+   "section": "Efficacité"
+  },
+  {
+   "question": "Pourquoi certains forages ont-ils échoué ?",
+   "document": "rapport_projet_fictif",
+   "section": "Efficacité"
+  },
+  {
+   "question": "Combien coûte un point d'eau en moyenne ?",
+   "document": "rapport_projet_fictif",
+   "section": "Efficience"
+  },
+  {
+   "question": "Quel est le principal risque après la fin du projet ?",
+   "document": "rapport_projet_fictif",
+   "section": "Durabilité"
+  },
+  {
+   "question": "Quelle est la place des femmes dans les comités de gestion ?",
+   "document": "rapport_projet_fictif",
+   "section": "Équité et genre"
+  },
+  {
+   "question": "Les élèves handicapés ont-ils accès aux latrines ?",
+   "document": "rapport_projet_fictif",
+   "section": "Équité et genre"
+  },
+  {
+   "question": "De combien l'absentéisme des filles a-t-il baissé ?",
+   "document": "rapport_projet_fictif",
+   "section": "Résumé des résultats"
+  },
+  {
+   "question": "Que recommande le rapport ?",
+   "document": "rapport_projet_fictif",
+   "section": "Recommandations"
+  }
+ ],
+ "hors_corpus": [
+  "Quelle est la capitale de l'Australie ?",
+  "Comment préparer un gâteau au chocolat ?",
+  "Qui a gagné la dernière Coupe du monde ?",
+  "Quel est le cours du dollar aujourd'hui ?",
+  "Comment changer un pneu crevé ?",
+  "Quel médicament prendre contre la migraine ?",
+  "Combien de planètes compte le système solaire ?",
+  "Quel est le meilleur téléphone portable ?",
+  "Comment apprendre la guitare ?",
+  "Quelle température fera-t-il demain ?",
+  "Qui a peint la Joconde ?",
+  "Comment installer une imprimante ?"
+ ],
+ "controle": [
+  {
+   "question": "Le suivi se fait-il une seule fois ou en continu ?",
+   "document": "guide_suivi_evaluation",
+   "section": "Différence entre suivi et évaluation"
+  },
+  {
+   "question": "Donne la définition de l'impact d'un projet",
+   "document": "guide_suivi_evaluation",
+   "section": "Chaîne des résultats"
+  },
+  {
+   "question": "Comment savoir si un indicateur est bien formulé ?",
+   "document": "guide_suivi_evaluation",
+   "section": "Indicateur SMART"
+  },
+  {
+   "question": "Que mesure-t-on avant de lancer les activités ?",
+   "document": "guide_suivi_evaluation",
+   "section": "Situation de référence"
+  },
+  {
+   "question": "Comment évaluer si l'argent a été bien utilisé ?",
+   "document": "guide_suivi_evaluation",
+   "section": "Critères d'évaluation"
+  },
+  {
+   "question": "Où écrit-on les hypothèses d'un projet ?",
+   "document": "guide_suivi_evaluation",
+   "section": "Théorie du changement"
+  },
+  {
+   "question": "Pour un sondage par grappes, par combien multiplier l'échantillon ?",
+   "document": "guide_collecte_donnees",
+   "section": "Taille de l'échantillon"
+  },
+  {
+   "question": "Les résultats des entretiens peuvent-ils être généralisés ?",
+   "document": "guide_collecte_donnees",
+   "section": "Méthodes qualitatives"
+  },
+  {
+   "question": "Comment réduire les erreurs de saisie ?",
+   "document": "guide_collecte_donnees",
+   "section": "Collecte mobile"
+  },
+  {
+   "question": "Un répondant a-t-il le droit d'arrêter l'entretien ?",
+   "document": "guide_collecte_donnees",
+   "section": "Consentement et protection des données"
+  },
+  {
+   "question": "Combien d'écoles sont concernées par le projet ?",
+   "document": "tdr_projet_fictif",
+   "section": "Contexte du projet"
+  },
+  {
+   "question": "Combien de groupes de discussion le consultant doit-il organiser ?",
+   "document": "tdr_projet_fictif",
+   "section": "Méthodologie attendue"
+  },
+  {
+   "question": "Quand faut-il remettre le rapport de démarrage ?",
+   "document": "tdr_projet_fictif",
+   "section": "Livrables et calendrier"
+  },
+  {
+   "question": "Quel poids a le prix dans la notation des offres ?",
+   "document": "tdr_projet_fictif",
+   "section": "Critères de sélection"
+  },
+  {
+   "question": "Quelle avance reçoit le consultant après le démarrage ?",
+   "document": "tdr_projet_fictif",
+   "section": "Modalités de paiement"
+  },
+  {
+   "question": "Pourquoi les pompes ont-elles coûté plus cher que prévu ?",
+   "document": "rapport_projet_fictif",
+   "section": "Efficience"
+  },
+  {
+   "question": "Combien de comités collectent des cotisations ?",
+   "document": "rapport_projet_fictif",
+   "section": "Durabilité"
+  },
+  {
+   "question": "Quelle étude faut-il mener avant de nouveaux forages ?",
+   "document": "rapport_projet_fictif",
+   "section": "Recommandations"
+  }
+ ],
+ "hors_corpus_controle": [
+  "Quel est le prix d'un billet d'avion pour Paris ?",
+  "Qui est le président de la BAD ?",
+  "Comment soigner le paludisme ?",
+  "Quelle est la recette de l'attiéké ?",
+  "Quand commence la saison des pluies ?",
+  "Comment créer un compte bancaire ?",
+  "Quel est le salaire moyen d'un évaluateur ?",
+  "Quels sont les bailleurs du projet EAU-ÉCOLE ?"
+ ]
+}
